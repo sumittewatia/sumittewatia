@@ -1,7 +1,7 @@
 # Hi, I am Sumit Tewatla 👋
 
 ## About Me
-- 🎓 B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2026-30)
+- 🎓 B.Tech CSE (AI & ML) Student at K.R. Mangalam University, Gurugram (Batch 2026-30)
 - 🌱 Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
 - 👀 Interested in: Full-Stack Development
 
